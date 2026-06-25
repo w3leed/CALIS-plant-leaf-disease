@@ -1,0 +1,17 @@
+{
+  "mcnemar_accuracy": {
+    "b": 68,
+    "c": 87,
+    "stat": 2.0903225806451613,
+    "p_value": 0.14799763102341476
+  },
+  "wilcoxon_bsi": {
+    "stat": 135931.0,
+    "p_value": 0.0
+  },
+  "bsi_relative_reduction_pct": 88.2,
+  "interpretation": {
+    "accuracy_significant": false,
+    "bsi_reduction_significant": true
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "model": "CALIS-ResNet50",
+  "leaf_iou": 0.26574555112106174,
+  "leaf_fraction": 0.7209414254426956,
+  "deletion_auc": 0.26541820849004893,
+  "insertion_auc": 0.7574805944417095
+}

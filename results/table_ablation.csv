@@ -1,0 +1,9 @@
+Configuration,Accuracy,Macro-F1,BSI
+Baseline (CE only),0.8499,0.7971,0.3916
++ Latt,0.8234,0.8028,0.3444
++ Lbg,0.9806,0.9753,0.0537
++ Lconf,0.8702,0.8618,0.4202
++ Latt + Lbg,0.978,0.9753,0.0716
++ Latt + Lconf,0.8718,0.8494,0.3573
++ Lbg + Lconf,0.9722,0.9722,0.0574
+Full CALIS,0.969,0.9689,0.0805

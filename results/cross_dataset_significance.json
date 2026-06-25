@@ -1,0 +1,20 @@
+{
+  "PlantDoc": {
+    "mcnemar_acc_p": 4.096102359844304e-07,
+    "wilcoxon_bsi_p": 0.0,
+    "acc_significant": true,
+    "bsi_significant": true
+  },
+  "RoCoLe": {
+    "mcnemar_acc_p": 0.24152977675001028,
+    "wilcoxon_bsi_p": 0.0,
+    "acc_significant": false,
+    "bsi_significant": true
+  },
+  "BRACOL": {
+    "mcnemar_acc_p": 0.0652067735468799,
+    "wilcoxon_bsi_p": 0.0,
+    "acc_significant": false,
+    "bsi_significant": true
+  }
+}

@@ -1,0 +1,4 @@
+method,baseline_leaf_fraction,calis_leaf_fraction
+Grad-CAM,0.5162,0.7344
+Grad-CAM++,0.5554,0.7293
+Integrated Gradients,0.3806,0.4784

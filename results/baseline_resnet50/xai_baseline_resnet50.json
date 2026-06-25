@@ -1,0 +1,7 @@
+{
+  "model": "Baseline-ResNet50",
+  "leaf_iou": 0.27663179052119347,
+  "leaf_fraction": 0.5275229038894177,
+  "deletion_auc": 0.24125297254590009,
+  "insertion_auc": 0.6857822720526457
+}

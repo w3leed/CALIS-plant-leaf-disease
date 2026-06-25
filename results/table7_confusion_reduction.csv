@@ -1,0 +1,11 @@
+true,pred,baseline_rate_%,calis_rate_%,reduction_%
+Tomato__Target_Spot,Tomato_Spider_mites_Two_spotted_spider_mite,10.95,9.52,13.0
+Tomato_Early_blight,Tomato_Late_blight,5.33,1.33,75.0
+Tomato_Early_blight,Tomato__Target_Spot,4.67,4.0,14.3
+Tomato_Leaf_Mold,Tomato_Spider_mites_Two_spotted_spider_mite,2.1,3.5,-66.7
+Tomato_Early_blight,Tomato_Bacterial_spot,2.0,0.0,100.0
+Tomato_Early_blight,Tomato_Leaf_Mold,2.0,0.0,100.0
+Tomato__Target_Spot,Tomato_Septoria_leaf_spot,1.9,0.0,100.0
+Tomato_Septoria_leaf_spot,Tomato_Leaf_Mold,1.88,1.88,0.0
+Tomato_Late_blight,Tomato_Early_blight,1.74,3.48,-100.0
+Tomato_Early_blight,Potato___Late_blight,1.33,0.0,100.0

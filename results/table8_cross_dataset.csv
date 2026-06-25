@@ -1,0 +1,4 @@
+dataset,n,n_healthy,n_diseased,acc_reliable,base_acc,calis_acc,base_f1,calis_f1,base_bsi,calis_bsi,delta_acc
+PlantDoc,2922,823,2099,True,0.719,0.6783,0.4594,0.5487,0.6979,0.4679,-0.0407
+RoCoLe,1560,791,769,True,0.6109,0.5891,0.6023,0.5751,0.7227,0.4739,-0.0218
+BRACOL,2885,2885,0,False,0.0347,0.0263,0.0335,0.0257,0.6103,0.246,-0.0083

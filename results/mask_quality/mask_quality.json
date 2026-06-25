@@ -1,0 +1,7 @@
+{
+  "n": 320,
+  "corner_mask_mean": 0.06456813216209412,
+  "center_mask_mean": 0.7322630882263184,
+  "leaf_area_fraction_mean": 0.3762911260128021,
+  "leaf_area_fraction_std": 0.06735233962535858
+}
