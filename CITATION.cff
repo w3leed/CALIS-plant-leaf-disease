@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CALIS: Confusion-Aware, Background-Invariant Supervision for Reliable and Explainable Plant Leaf Disease Recognition"
+authors:
+  - family-names: Shaban
+    given-names: Hassan
+  - family-names: Khadrawy
+    given-names: "Waleed K."
+  - family-names: Al-Sayed
+    given-names: "Mustafa M."
+version: v1.1
+date-released: 2026-06-25
