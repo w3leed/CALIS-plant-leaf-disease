@@ -1,5 +1,7 @@
 # CALIS: Confusion-Aware, Lesion-Focused, and Background-Invariant Supervision Guided by Explainable AI for Plant Leaf Disease Recognition
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20877510.svg)](https://doi.org/10.5281/zenodo.20877510)
+
 This repository contains the complete pipeline, configurations, fixed split files, result
 artifacts, and auditing scripts for the paper *CALIS: Confusion-Aware, Lesion-Focused, and Background-Invariant Supervision Guided by Explainable AI for Plant Leaf Disease Recognition* (Scientific Reports).
 
