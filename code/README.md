@@ -33,6 +33,7 @@ every result can be reproduced exactly.
 | `metrics.py` | Evaluation, Background Sensitivity Index, bootstrap confidence intervals, significance tests. |
 | `train.py` | Train the baselines and CALIS; write metrics and per-sample predictions. |
 | `cross_dataset.py` | Zero-shot binary (healthy/diseased) evaluation and BSI on external datasets. |
+| `count_label_mapping.py` | Counts matched/fallback healthy and diseased labels per target dataset (no TensorFlow needed). |
 | `evaluate_xai.py` | Grad-CAM leaf-focus and faithfulness metrics; confusion-reduction analysis. |
 
 ## Typical run order

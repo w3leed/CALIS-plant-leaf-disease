@@ -32,13 +32,26 @@ DISEASE_KEYWORDS = ["blight", "rust", "spot", "mold", "mildew", "virus", "mite",
                     "smut", "septoria", "spider", "target", "yellow", "leaf_spot"]
 
 
+def binary_label_with_source(path_lower):
+    """Return (label, source): label 0 = healthy, 1 = diseased; source is "match" when a
+    "healthy" or disease token decided the label and "fallback" when the path contains neither.
+
+    The input is "<parent directory name>/<file name>" in lower case (see index_target).
+    The "healthy" test runs first, so a path containing "unhealthy" would be labeled healthy.
+    No image path in PlantDoc, RoCoLe or BRACOL contains "unhealthy", or both "healthy" and a
+    disease token, so the test order affects no label in this study; the order is kept exactly
+    as it was when the reported results were produced. See count_label_mapping.py.
+    """
+    if "healthy" in path_lower:
+        return 0, "match"
+    if any(keyword in path_lower for keyword in DISEASE_KEYWORDS):
+        return 1, "match"
+    return 0, "fallback"
+
+
 def binary_label_from_path(path_lower):
     """Return 0 (healthy) or 1 (diseased) from an image path using disease keywords."""
-    if "healthy" in path_lower:
-        return 0
-    if any(keyword in path_lower for keyword in DISEASE_KEYWORDS):
-        return 1
-    return 0
+    return binary_label_with_source(path_lower)[0]
 
 
 def index_target(root):

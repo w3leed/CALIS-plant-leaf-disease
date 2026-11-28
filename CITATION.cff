@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "CALIS: Confusion-Aware, Background-Invariant Supervision for Reliable and Explainable Plant Leaf Disease Recognition"
+title: "CALIS: Confusion-Aware, Lesion-Focused, and Background-Invariant Supervision Guided by Explainable AI for Plant Leaf Disease Recognition"
 authors:
   - family-names: Shaban
     given-names: Hassan
@@ -8,5 +8,15 @@ authors:
     given-names: "Waleed K."
   - family-names: Al-Sayed
     given-names: "Mustafa M."
-version: v1.1
-date-released: 2026-06-25
+license: CC-BY-4.0
+abstract: >-
+  Code archive for the manuscript "CALIS: Confusion-Aware, Lesion-Focused, and
+  Background-Invariant Supervision Guided by Explainable AI for Plant Leaf Disease
+  Recognition" (Scientific Reports). v1.4 adds code/count_label_mapping.py, which
+  reproduces the healthy/diseased label counts of the cross-dataset protocol
+  (Table 5 of the revised manuscript), documents the labeling rule in
+  code/cross_dataset.py, and aligns the title and license (CC BY 4.0) with the
+  manuscript. The trained-model weights and raw evaluation outputs (runs_v2) are
+  archived in version v1.2 of this record: https://doi.org/10.5281/zenodo.20979364
+version: v1.4
+date-released: 2026-11-28
